@@ -2,7 +2,7 @@ package com.example;
 
 public class App {
     public static void main(String[] args) {
-        System.out.println("Hello from Jenkins CI Pipeline!");
+    System.out.println("Hello from Jenkins! Automatic CI is working.");
         System.out.println("2 + 3 = " + add(2, 3));
     }
 
